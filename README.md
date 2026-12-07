@@ -1,5 +1,7 @@
 # DISCONTINUED - PLEASE REFER TO ITS FORK BY Pizzaaah AT https://github.com/Pizzaaah/Volume-Controller-Plus
 
+# REPLACED BY WAVECONTROLLER FOR BALLISTA: https://github.com/oparada1988/Ballista-WaveController
+
 # Volume Control Plus for StreamController
 <img width="1000" height="360" alt="g31" src="https://github.com/user-attachments/assets/254e6175-572e-4f63-beaa-333d7a278b89" />
 
